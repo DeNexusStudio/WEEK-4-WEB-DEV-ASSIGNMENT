@@ -1,0 +1,111 @@
+/* General Styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Header - Flexbox */
+header {
+  display: flex;
+  justify-content: space-between; /* space between logo and nav */
+  align-items: center;
+  padding: 15px;
+  background: #333;
+  color: #fff;
+}
+
+header h1 {
+  font-size: 1.5rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background: #563f63;
+}
+
+.hero h2 {
+  margin-bottom: 10px;
+}
+
+.hero button {
+  padding: 10px 20px;
+  border: none;
+  background: #333;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.hero button:hover {
+  background: #555;
+}
+
+/* Services - Grid */
+.services {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 equal columns */
+  gap: 20px;
+  padding: 30px;
+  background: #fafafa;
+}
+
+.service {
+  background: #ddd;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.service:hover {
+  transform: scale(1.05);
+  background: #ccc;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #333;
+  color: white;
+}
+
+/* Responsiveness with Media Queries */
+@media (max-width: 992px) {
+  .services {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns on tablet */
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column; /* Stack logo and nav */
+    text-align: center;
+  }
+
+  .nav-links {
+    flex-direction: column;
+  }
+
+  .services {
+    grid-template-columns: 1fr; /* Single column on mobile */
+  }
+}
